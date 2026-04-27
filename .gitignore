@@ -1,0 +1,17 @@
+# Entornos Virtuales
+venv/
+env/
+.env
+
+# Archivos de Datos y Privacidad (Ignorar PDFs, Scans y Excel)
+data/
+Procesamiento_de_facturas.xlsx
+knowledge_store.json
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/

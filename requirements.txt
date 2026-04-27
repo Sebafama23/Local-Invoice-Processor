@@ -1,0 +1,8 @@
+pdfplumber
+pymupdf
+Pillow
+pandas
+openpyxl
+requests
+python-dotenv
+openpyxl
